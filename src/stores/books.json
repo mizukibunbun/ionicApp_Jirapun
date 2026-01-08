@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Jujutsu Kaisen (มหาเวทย์ผนึกมาร) Vol. 6",
+    "author": "Gege Akutami",
+    "price": "450.00฿",
+    "available_copies": 3,
+    "cover_url": "https://thematter.co/wp-content/uploads/2021/06/Jujutsu-Kaisen-Vol-6-Cover.jpg"
+  },
+  {
+    "id": 2,
+    "title": "One Piece (วันพีซ) Vol. 100",
+    "author": "Eiichiro Oda",
+    "price": "389.00฿",
+    "available_copies": 5,
+    "cover_url": "https://cdn-ookbee.okbcdn.net/Books/InterComic/2021/20211020070535135895/Thumbnails/Cover.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Attack on Titan (ผ่าพิภพไททัน) Vol. 34",
+    "author": "Hajime Isayama",
+    "price": "299.00฿",
+    "available_copies": 0,
+    "cover_url": "https://inwfile.com/s-di/1l0hmb.jpg"
+  },
+  {
+    "id": 4,
+    "title": "My Gift LVL 9999 Unlimited Gacha",
+    "author": "Gacha King",
+    "price": "420.00฿",
+    "available_copies": 4,
+    "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSSgocc99Q7kaOq4mJK2Dz7SG4sytwxBTSyA&s" 
+  },
+  {
+    "id": 5,
+    "title": "The Cold Blooded Warrior",
+    "author": "Shadow Blade",
+    "price": "355.00฿",
+    "available_copies": 2,
+    "cover_url": "https://d9brewing.com/img/facecat/the-cold-blooded-warrior-cover.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Sakamoto Days (วันวันของซากาโมโตะ)",
+    "author": "Yuto Suzuki",
+    "price": "310.00฿",
+    "available_copies": 6,
+    "cover_url": "https://upload.wikimedia.org/wikipedia/th/3/32/Sakamoto_Days%2C_volume_1_thai_version.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Blue Lock (ขังดวลแข้ง) Vol. 1",
+    "author": "Muneyuki Kaneshiro",
+    "price": "285.00฿",
+    "available_copies": 1,
+    "cover_url": "https://inwfile.com/s-di/s8817o.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Mato Seihei no Slave (ทาสสุดแกร่งแห่งหน่วยป้องกันอสูร)",
+    "author": "Takahiro",
+    "price": "520.00฿",
+    "available_copies": 5,
+    "cover_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7WBgpE5L7a9b6bM14Jb-lSaQp4xI1fjgz4Q&s"
+  },
+  {
+    "id": 9,
+    "title": "Kage no Jitsuryokusha (ผู้กล้าสายจืดชืดอยากจะเทพ) Vol. 1",
+    "author": "Daisuke Aizawa",
+    "price": "499.00฿",
+    "available_copies": 0,
+    "cover_url": "https://cdn-local.mebmarket.com/meb/server1/182389/Thumbnail/book_detail_large.gif?2"
+  },
+  {
+    "id": 10,
+    "title": "Drawing Saikyou Mangaka wa Oekaki Skill de Isekai Musou Suru",
+    "author": "MINT CODER (นามแฝง)",
+    "price": "390.00฿",
+    "available_copies": 3,
+    "cover_url": "https://i.ebayimg.com/images/g/U2MAAOSwA9tly9v5/s-l400.jpg"
+  }
+]

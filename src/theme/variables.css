@@ -1,2 +1,164 @@
-/* For information on how to create your own theme, please see:
-http://ionicframework.com/docs/theming/ */
+/* Theme Variables for Memories App */
+.ios .ion-page
+{
+  --background: #f0f0f0;
+}
+.md .ion-page {
+  --background: #e0e0e0;
+}
+:root {
+  /** Primary (น้ำเงินหลัก มินิมอล) **/
+  --ion-color-primary: #3a7bd5;
+  --ion-color-primary-rgb: 58, 123, 213;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #326dbf;
+  --ion-color-primary-tint: #5a95e0;
+
+  /** Secondary (ฟ้าอ่อนสะอาด) **/
+  --ion-color-secondary: #a7d8f0;
+  --ion-color-secondary-rgb: 167, 216, 240;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-shade: #90c0d8;
+  --ion-color-secondary-tint: #bee4f7;
+
+  /** Tertiary (ฟ้าเกือบขาว ใช้พื้นหลังบางส่วน) **/
+  --ion-color-tertiary: #eaf6fb;
+  --ion-color-tertiary-rgb: 234, 246, 251;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade: #d0e0e6;
+  --ion-color-tertiary-tint: #f2f9fc;
+
+  /** Text & Background **/
+  --ion-background-color: #add1f5;
+  --ion-text-color: #2f2f2f;
+
+  /** Success / Warning / Danger **/
+  --ion-color-success: #4cd964;
+  --ion-color-warning: #ffd43b;
+  --ion-color-danger: #ff6b6b;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    --ion-background-color: #1a1a1a;
+    --ion-text-color: #eaeaea;
+    --ion-color-primary: #5a95e0;
+    --ion-color-secondary: #7bbde5;
+    --ion-color-tertiary: #3d5a80;
+  }
+
+  ion-card {
+    background-color: #222;
+  }
+}
+
+/* Font & Global Style */
+body {
+  font-family: 'Prompt', sans-serif;
+  background-color: var(--ion-background-color);
+  color: var(--ion-text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ปุ่ม */
+ion-button {
+  border-radius: 10px;
+  text-transform: none;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+ion-button:hover {
+  background: #d0e0e6;
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+/* เวลา Click */
+ion-button:active {
+  transform: scale(0.97);
+  filter: brightness(0.95);
+}
+
+ion-button:active {
+  transform: scale(0.98);
+  filter: brightness(0.9);
+}
+
+/* Back Button */
+ion-back-button {
+  color: #fff !important;
+  --color-hover: var(--ion-color-secondary);
+}
+
+/*  List */
+ion-list ion-item {
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: var(--ion-color-tertiary);
+  transition: background 0.3s ease;
+   
+}
+ion-list ion-item:hover {
+  background: var(--ion-color-secondary-tint);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Toolbar */
+ion-toolbar {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+  box-shadow: none; /* ตัดเงาให้เรียบ */
+}
+
+ion-item {
+  --background-hover: rgb(0, 85, 127);
+  --color: #201f1f;
+  margin: 5x 20px;
+}
+ion-label {
+  --color :#ffffff;
+  font-size: 20px;
+  margin-left: 5px;
+  margin: 20px 40px;
+
+}
+ion-title {
+  font-weight: 600;
+  font-size: 18px;
+  
+}
+ion-content {
+  justify-content: center;
+  align-items: center;
+
+}
+ion-content .h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  
+}
+ion-card {
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+ion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+ion-card-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+ion-card-subtitle {
+  font-size: 24px;
+  color: #282727;
+}
+
